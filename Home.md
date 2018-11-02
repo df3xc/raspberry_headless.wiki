@@ -5,11 +5,11 @@ Welcome to the raspberry_headless wiki!
 raspi-config --expand-rootfs
 reboot
 
-ROOT PASSWORD
+<b>ROOT PASSWORD<b>
 
 remove password : sudo passwd -d root
 
-SAMBA:
+<b>SAMBA<b>
 
 sed -i 's/read only = yes/read only = no/g' /etc/samba/smb.conf
 
