@@ -1,6 +1,6 @@
 Welcome to the raspberry_headless wiki!
 
-#<b>Maximize size of filesystem<b> 
+# <b>Maximize size of filesystem<b> 
 
 raspi-config --expand-rootfs
 reboot
