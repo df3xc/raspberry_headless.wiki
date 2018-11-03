@@ -32,4 +32,7 @@ just insert SD card an boot ....
 
 /opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh
 
+## stop the blue LED
+
+echo none > /sys/class/leds/beaglebone\:green\:usr0/trigger
 
