@@ -28,7 +28,7 @@ smbpasswd -a pi
 
 just insert SD card an boot ....
 
-## Flash EMMC using SD Card
+## Flash eMMC using SD Card
 
 /opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh
 
