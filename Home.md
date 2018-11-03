@@ -3,6 +3,7 @@ Welcome to the raspberry_headless wiki!
 # Maximize size of filesystem
 
 raspi-config --expand-rootfs
+
 reboot
 
 # ROOT PASSWORD 
@@ -17,4 +18,8 @@ smbpasswd -a pi
 
 /etc/init.d/samba restart
 
+# BEAGLEBONE BLACK
 
+boot from SD card : just insert SD card an boot ....
+
+Flash EMMC using SD Card: 
