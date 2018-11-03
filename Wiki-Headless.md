@@ -1,5 +1,9 @@
 Welcome to the raspberry_headless wiki!
 
+# use rc.local 
+
+ systemctl enable rc-local.service
+
 # Maximize size of filesystem
 
 raspi-config --expand-rootfs
