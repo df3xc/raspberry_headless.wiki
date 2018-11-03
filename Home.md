@@ -20,6 +20,12 @@ smbpasswd -a pi
 
 # BEAGLEBONE BLACK
 
-boot from SD card : just insert SD card an boot ....
+## boot from SD card 
 
-Flash EMMC using SD Card: 
+just insert SD card an boot ....
+
+## Flash EMMC using SD Card
+
+/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh
+
+
