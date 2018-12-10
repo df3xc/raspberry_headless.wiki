@@ -4,6 +4,8 @@ Welcome to the raspberry_headless wiki!
 
  systemctl enable rc-local.service
 
+[Nice article](https://www.linuxbabe.com/linux-server/how-to-enable-etcrc-local-with-systemd)
+
 # Maximize size of filesystem
 
 raspi-config --expand-rootfs
@@ -36,8 +38,8 @@ just insert SD card an boot ....
 
 echo none > /sys/class/leds/beaglebone\:green\:usr0/trigger
 
-## enable rc.local
 
-Use sudo systemctl enable rc-local.service to ensure that /etc/rc.local is executed during the startup
+
+
  
 
