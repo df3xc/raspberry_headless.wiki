@@ -36,3 +36,8 @@ just insert SD card an boot ....
 
 echo none > /sys/class/leds/beaglebone\:green\:usr0/trigger
 
+## enable rc.local
+
+Use sudo systemctl enable rc-local.service to ensure that /etc/rc.local is executed during the startup
+ 
+
