@@ -38,6 +38,28 @@ just insert SD card an boot ....
 
 echo none > /sys/class/leds/beaglebone\:green\:usr0/trigger
 
+## run a service
+
+cd /etc/systemd/system
+
+create testServer.service
+
+`[Unit]
+Description=ENS Test Server
+After=network.target
+StartLimitIntervalSec=0
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=root
+ExecStart=/home/debian/testServer/TestServer.exe
+
+[Install]
+WantedBy=multi-user.target
+´
+
+
 
 
 
