@@ -12,7 +12,7 @@ raspi-config --expand-rootfs
 
 reboot
 
-# ROOT PASSWORD 
+# DELETE ROOT PASSWORD 
 
 remove password : sudo passwd -d root
 
@@ -28,7 +28,7 @@ smbpasswd -a pi
 
 ## boot from SD card 
 
-just insert SD card an boot ....
+just insert SD card with a valid image an boot ....
 
 ## Flash eMMC using SD Card
 
@@ -49,7 +49,7 @@ Description=ENS Test Server
 After=network.target
 StartLimitIntervalSec=0
 [Service]
-Type=simple
+Type=s
 Restart=always
 RestartSec=1
 User=root
