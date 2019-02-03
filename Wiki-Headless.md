@@ -42,20 +42,30 @@ echo none > /sys/class/leds/beaglebone\:green\:usr0/trigger
 
 cd /etc/systemd/system
 
-create testServer.service
+create new file testServer.service
 
-[Unit]
+[Unit] 
+
 Description=ENS Test Server
+
 After=network.target
+
 StartLimitIntervalSec=0
+
 [Service]
+
 Type=s
+
 Restart=always
+
 RestartSec=1
+
 User=root
+
 ExecStart=/home/debian/testServer/TestServer.exe
 
 [Install]
+
 WantedBy=multi-user.target
 
 
